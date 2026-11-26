@@ -1,0 +1,24 @@
+# KiCad temporary/autosave files
+*-backups/
+*-cache.lib
+*-rescue*
+*.lck
+*.kicad_prl
+*.bak
+*.tmp
+# Simulation outputs
+*.raw
+*.log
+*.plt
+# Build artifacts
+build/
+dist/
+*.bit
+*.bin
+*.hex
+*.vcd
+*.fst
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
