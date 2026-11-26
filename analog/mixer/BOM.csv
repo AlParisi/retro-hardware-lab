@@ -1,1 +1,15 @@
-Reference,Value,Package,Manufacturer Part,Alternatives,Qty,Notes\n
+Reference,Value,Package,Manufacturer Part,Alternatives,Qty,Notes
+U1-U2,TL072,DIP-8,Texas Instruments TL072CP; verify package,TL072CP from another manufacturer,2,Dual op-amp; use DIP sockets if through-hole; check supply pinout
+R*,100k,Axial THT 1/4W 1%,Generic metal-film,100k 1% metal-film,8,Manual BOM quantity; confirm reference designators against schematic
+R*,27k,Axial THT 1/4W 1%,Generic metal-film,27k 1% metal-film,1,CLP gain-setting network
+R*,1k,Axial THT 1/4W 1%,Generic metal-film,1k 1% metal-film,3,Output series resistors
+R*,10R,Axial THT 1/4W 1%,Generic metal-film,10 ohm 1% metal-film,2,Power/rail series parts shown in original kit BOM; confirm exact placement before assembly
+C*,47uF 25V,Radial electrolytic 5mm pitch (verify),Generic 105C electrolytic,47uF 25V or higher,2,Observe polarity; voltage rating >=25V
+C*,100nF,Radial/ceramic THT,Generic X7R or film,100nF 50V,6,Local supply decoupling; place close to IC supply pins
+D*,SB140,DO-41 (verify),Diodes Inc SB140,1N5818 or equivalent Schottky,2,Manual notes 1N5818 as possible substitute; verify orientation and role
+D*,1N4148,DO-35,Generic 1N4148,1N914 subject to verification,2,Opposed clipping diodes in CLP branch
+RV1-RV3,B100K,Panel potentiometer,Choose footprint after panel design,Equivalent linear 100k,3,Three channel level controls; B = linear taper
+RT1,20k trimmer,PCB trimmer,3296W-1-203LF or suitable footprint,20k multi-turn trimmer,1,CLP adjustment; confirm pinout/footprint
+J*,Switched mono jack,3.5mm Eurorack jack,Choose exact jack and footprint,Compatible switched mono jack,6,Three input plus three output sockets; verify normal contacts and pinout
+U1-U2,DIP-8 socket,Through-hole socket,Generic turned-pin or machined socket,Standard DIP-8 socket,2,Recommended for serviceability; optional if soldering IC directly
+P1,Power header,2x5 keyed Eurorack header,Choose exact shrouded header,Compatible keyed 10-pin header,1,Confirm cable orientation and ±12V pinout against PSU; original kit hardware
